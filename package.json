@@ -5,5 +5,8 @@
   "description": "A one-page portfolio for Biraj Thapa",
   "scripts": {
     "start": "node server.js"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
