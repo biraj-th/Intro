@@ -1,0 +1,9 @@
+{
+  "name": "biraj-thapa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A one-page portfolio for Biraj Thapa",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
